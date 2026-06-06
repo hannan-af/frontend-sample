@@ -1,0 +1,1041 @@
+@media screen and (max-width: 2160px){
+    
+
+#menusec{
+    border: 2px solid black;
+    width: 100%;
+    height: 60vh;
+    background-image: url(vector-mountain-landscape-lake-highlands_981067-1238.jpg);
+    background-position: center;
+    background-size: cover;
+    
+}
+#a1a{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 10px;
+    align-items: first baseline;
+}
+
+#navbar{
+    margin-right: 20px;
+}
+#abtn{
+    background-color: rgb(142, 234, 184);
+    color: white;
+    border: none;
+    height: 26px;
+    border-radius: 10px;
+    cursor: pointer;
+    
+}
+
+
+#a2{
+    margin-top: 2px;
+    width: 100%;
+    height: 10vh;
+}
+
+#a2a{
+    text-decoration: underline 2px;
+    text-align: center;
+    font-size: small;
+    font-style: initial;
+    font-weight: 600;
+    margin-top: 40px;
+}
+
+#a3{
+    padding-left: 50px;
+    padding-right: 100px;
+    width: 100%;
+    height: 40vh;
+    
+}
+
+#a3box{
+    float: left;
+    margin-top: 50px;
+    margin-left: 50px;
+    border: 1px solid black;
+    width: 19%;
+    height: 32vh ;
+}
+
+
+
+#a4{
+    margin-top: 2px;
+    
+    width: 100%;
+    height: 40vh;
+}
+
+#bmain{
+
+    
+    width: 100%;
+    height: 60vh;
+    background-image: linear-gradient(rgba(1,2,3,0.6), rgba(1,2,3,0.6)), url(istockphoto-1272711223-612x612.jpg);
+    background-position: center;
+    background-size: cover;
+    
+}
+
+#imgbox{
+    display: flex;
+}
+#imgbox1{
+    margin-left: 150px;
+   
+    width: 40%;
+    height: 50vh;
+}
+#imgbox2{
+    display: flex;
+    position: relative;
+    width: 40%;
+    height: 50vh;
+}
+#btn2{
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 20px;
+    height: 32px;
+}
+
+#btn3{
+    background-color: rgb(142, 234, 184);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    height: 32px;
+    width: 100px;
+}
+
+#img21{
+
+    position: absolute;
+    left: 70px;
+    top: 40px;
+    margin-top: 20px;
+    width: 37%;
+    height: 25vh;
+    background-image: url(healthy-avo-food.jpg);
+    background-position: center;
+    background-size: cover;
+}
+#img22{
+    position: absolute;
+    top: 110px;
+    z-index: 1;
+    margin-top: 20px;
+    width: 30%;
+    height: 25vh;
+    background-image: url(fried-salmon-steak-cooked-green-600nw-2489026949.jpg);
+    background-position: center;
+    background-size: cover;
+}
+#img23{
+    position: absolute;
+    left: 100px;
+    top: 190px;
+    margin-top: 20px;
+    width: 40%;
+    height: 25vh;
+    background-image: url(roasted-chicken-dinner-platter-delicious-feast_632498-25445.jpg);
+    background-position: center;
+    background-size: cover;
+}
+#list1{
+    text-align: center;
+}
+#list1 a{
+    text-decoration: none;
+    color: black;
+    margin-left: 20px;
+    margin-top: 40px;
+}
+
+#list1 a:hover {
+    cursor: pointer;
+    color: rgb(128, 207, 164)
+}
+
+#mimg{
+    display: flex;
+    margin-left: 180px;
+    margin-right: 180px;
+    width: 100%;
+    height: 35vh;
+    margin-top: 20px;
+    
+}
+#mimg2{
+    display: flex;
+    margin-left: 180px;
+    margin-right: 180px;
+    width: 100%;
+    height: 35vh;
+    
+}
+#ming1{
+   
+    width: 15%;
+    height: 30vh;
+    background-image: url(pexels-steve-1585325.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+#ming2{
+   
+    width: 15%;
+    height: 30vh;
+    background-image: url(pexels-steve-1585325.jpg);
+    background-position: center;
+    background-size: cover;
+}
+#ming3{
+    
+    width: 15%;
+    height: 30vh;
+    background-image: url(pexels-steve-1585325.jpg);
+    background-position: center;
+    background-size: cover;
+}
+#ming4{
+    border: 1px solid white;
+    width: 15%;
+    height: 30vh;
+    background-image: url(pexels-steve-1585325.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+#part2{
+    border: 2px solid rgb(171, 223, 194);
+    width: 100%;
+    height: 60vh;
+    background-color: rgb(171, 223, 194) ;
+}
+#prpart2a{
+    display: flex;
+    margin-right: 150px;
+}
+#part2a{
+    margin-left: 290px;
+    width: 30%;
+    height: 40vh;
+    background-image: url(istockphoto-476116580-612x612.jpg);
+    background-position: center;
+    background-size: cover;
+}
+#part2aa{
+    background-color: black;
+    opacity: 0.6;
+}
+#part2b{
+    margin-left: 20px;
+
+    width: 25%;
+    height: 40vh;
+}
+#part2c{
+    width: 99%;
+    height: 19vh;
+    background-image: url(istockphoto-476116580-612x612.jpg);
+    background-position: center;
+    background-size: cover;
+}
+#part2d{
+    margin-top: 20px; 
+    width: 99%;
+    height: 18vh;
+    background-image: url(istockphoto-476116580-612x612.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+#bblock{
+    display: flex;
+    padding: 10px;
+    gap: 20px;
+    align-items: center;
+    padding-left: 330px;
+    margin-top: 10px;
+    width: 100%;
+    height: 20vh;
+}
+
+#bblock1{
+    background-color: rgb(240, 240, 241);
+    width: 12%;
+    height: 12vh;
+}
+#bblock1 h3{
+    text-align: center;
+    color: rgb(142, 234, 184);
+    margin-top: 20px;
+}
+
+#bblock1 p{
+    text-align: center;
+    margin-bottom: 20px;
+}
+#cblock{
+   
+    width: 100%;
+    height: 50vh;
+    background-image: linear-gradient(rgba(2,3,4,0.9), rgba(128, 157, 186, 0.9)), url('pexels-stywo-1054218.jpg');
+    background-position: center;
+    background-size: cover;
+}
+#cblock2{
+    display: flex;
+    padding-left: 320px;
+    gap: 20px;
+}
+#cblock1{
+    
+    width: 35%;
+    height: 35vh;
+}
+#cblock1a{
+    border: 2px solid black;
+    width: 20%;
+    height: 8vh;
+    float: left;
+}
+#cblock1a{
+    border: 2px solid black;
+    width: 38%;
+    height: 7vh;
+ 
+}
+#cblock2a{
+    border: 2px solid black;
+    width: 38%;
+    height: 7vh;
+}
+#cblock3a{
+    border: 2px solid black;
+    width: 80%;
+    height: 20vh;
+}
+#cblockm{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 40%;
+    height: 27vh;
+}
+
+#infob{
+    color: white;
+    background-color:rgb(142, 234, 184);
+   height: 5vh;
+   border: none;
+   border-radius: 20px;
+}
+}
+
+
+
+@media screen and (max-width: 992px){
+    
+
+#menusec{
+    border: 2px solid black;
+    width: 100%;
+    height: 60vh;
+    background-image: url(vector-mountain-landscape-lake-highlands_981067-1238.jpg);
+    background-position: center;
+    background-size: cover;
+    
+}
+#a1a{
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    padding-bottom: 10px;
+    align-items: first baseline;
+}
+
+#navbar{
+    margin-right: 20px;
+}
+#abtn{
+    background-color: rgb(142, 234, 184);
+    color: white;
+    border: none;
+    height: 26px;
+    border-radius: 10px;
+    cursor: pointer;
+    
+}
+
+
+#a2{
+    margin-top: 2px;
+    width: 100%;
+    height: 10vh;
+}
+
+#a2a{
+    text-decoration: underline 2px;
+    text-align: center;
+    font-size: small;
+    font-style: initial;
+    font-weight: 600;
+    margin-top: 40px;
+}
+
+#a3{
+    padding-left: 2px;
+    width: 100%;
+    height: 42vh;
+}
+
+#a3box{
+    float: left;
+    margin-top: 50px;
+    margin-left: 50px;
+    border: 1px solid black;
+    width: 19%;
+    height: 34vh ;
+}
+
+
+
+#a4{
+    margin-top: 2px;
+    
+    width: 100%;
+    height: 40vh;
+}
+
+#bmain{
+
+    
+    width: 100%;
+    height: 60vh;
+    background-image: linear-gradient(rgba(1,2,3,0.6), rgba(1,2,3,0.6)), url(istockphoto-1272711223-612x612.jpg);
+    background-position: center;
+    background-size: cover;
+    
+}
+
+#imgbox{
+    display: flex;
+}
+#imgbox1{
+    margin-left: 150px;
+   
+    width: 40%;
+    height: 50vh;
+}
+#imgbox2{
+    display: flex;
+    position: relative;
+    width: 40%;
+    height: 50vh;
+}
+#btn2{
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 20px;
+    height: 32px;
+}
+
+#btn3{
+    background-color: rgb(142, 234, 184);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    height: 32px;
+    width: 100px;
+}
+
+#img21{
+
+    position: absolute;
+    left: 70px;
+    top: 40px;
+    margin-top: 20px;
+    width: 37%;
+    height: 25vh;
+    background-image: url(healthy-avo-food.jpg);
+    background-position: center;
+    background-size: cover;
+}
+#img22{
+    position: absolute;
+    top: 110px;
+    z-index: 1;
+    margin-top: 20px;
+    width: 30%;
+    height: 25vh;
+    background-image: url(fried-salmon-steak-cooked-green-600nw-2489026949.jpg);
+    background-position: center;
+    background-size: cover;
+}
+#img23{
+    position: absolute;
+    left: 100px;
+    top: 190px;
+    margin-top: 20px;
+    width: 40%;
+    height: 25vh;
+    background-image: url(roasted-chicken-dinner-platter-delicious-feast_632498-25445.jpg);
+    background-position: center;
+    background-size: cover;
+}
+#list1{
+    text-align: center;
+}
+#list1 a{
+    text-decoration: none;
+    color: black;
+    margin-left: 20px;
+    margin-top: 40px;
+}
+
+#list1 a:hover {
+    cursor: pointer;
+    color: rgb(128, 207, 164)
+}
+
+#mimg{
+    display: flex;
+    margin-left: 80px;
+    margin-right: 680px;
+    width: 100%;
+    height: 35vh;
+    margin-top: 20px;
+    
+}
+#mimg2{
+    display: flex;
+    margin-left: 80px;
+    margin-right: 680px;
+    width: 100%;
+    height: 35vh;
+    
+}
+#ming1{
+   
+    width: 15%;
+    height: 30vh;
+    background-image: url(pexels-steve-1585325.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+#ming2{
+   
+    width: 15%;
+    height: 30vh;
+    background-image: url(pexels-steve-1585325.jpg);
+    background-position: center;
+    background-size: cover;
+}
+#ming3{
+    
+    width: 15%;
+    height: 30vh;
+    background-image: url(pexels-steve-1585325.jpg);
+    background-position: center;
+    background-size: cover;
+}
+#ming4{
+    border: 1px solid white;
+    width: 15%;
+    height: 30vh;
+    background-image: url(pexels-steve-1585325.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+#part2{
+    border: 2px solid rgb(171, 223, 194);
+    width: 100%;
+    height: 60vh;
+    background-color: rgb(171, 223, 194) ;
+}
+#prpart2a{
+    display: flex;
+    margin-right: 150px;
+}
+#part2a{
+    margin-left: 250px;
+    width: 30%;
+    height: 40vh;
+    background-image: url(istockphoto-476116580-612x612.jpg);
+    background-position: center;
+    background-size: cover;
+}
+#part2aa{
+    background-color: black;
+    opacity: 0.6;
+}
+
+#part2b{
+    margin-left: 20px;
+
+    width: 25%;
+    height: 40vh;
+}
+#part2c{
+    width: 99%;
+    height: 19vh;
+    background-image: url(istockphoto-476116580-612x612.jpg);
+    background-position: center;
+    background-size: cover;
+}
+#part2d{
+    margin-top: 20px; 
+    width: 99%;
+    height: 18vh;
+    background-image: url(istockphoto-476116580-612x612.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+#bblock{
+    display: flex;
+    padding: 10px;
+    gap: 20px;
+    align-items: center;
+    padding-left: 230px;
+    margin-top: 10px;
+    width: 100%;
+    height: 20vh;
+}
+
+#bblock1{
+    background-color: rgb(240, 240, 241);
+    width: 12%;
+    height: 12vh;
+}
+#bblock1 h3{
+    text-align: center;
+    color: rgb(142, 234, 184);
+    margin-top: 20px;
+}
+
+#bblock1 p{
+    text-align: center;
+    margin-bottom: 20px;
+}
+#cblock{
+   
+    width: 100%;
+    height: 50vh;
+    background-image: linear-gradient(rgba(2,3,4,0.9), rgba(128, 157, 186, 0.9)), url('pexels-stywo-1054218.jpg');
+    background-position: center;
+    background-size: cover;
+}
+#cblock2{
+    display: flex;
+    padding-left: 320px;
+    gap: 20px;
+}
+#cblock1{
+    
+    width: 35%;
+    height: 35vh;
+}
+
+
+#cblock1a{
+    border: 2px solid black;
+    width: 20%;
+    height: 8vh;
+    float: left;
+}
+#cblock1a{
+    border: 2px solid black;
+    width: 38%;
+    height: 7vh;
+ 
+}
+#cblock2a{
+    border: 2px solid black;
+    width: 38%;
+    height: 7vh;
+}
+#cblock3a{
+    border: 2px solid black;
+    width: 80%;
+    height: 20vh;
+}
+#cblockm{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 40%;
+    height: 27vh;
+}
+
+#infob{
+    color: white;
+    background-color:rgb(142, 234, 184);
+   height: 5vh;
+   border: none;
+   border-radius: 20px;
+}
+}
+
+@media screen and (max-width: 768px){
+    
+
+#menusec{
+    border: 2px solid black;
+    width: 100%;
+    height: 60vh;
+    background-image: url(vector-mountain-landscape-lake-highlands_981067-1238.jpg);
+    background-position: center;
+    background-size: cover;
+    
+}
+#a1a{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 10px;
+    align-items: first baseline;
+}
+
+#navbar{
+    margin-right: 20px;
+}
+#abtn{
+    background-color: rgb(142, 234, 184);
+    color: white;
+    border: none;
+    height: 26px;
+    border-radius: 10px;
+    cursor: pointer;
+    
+}
+
+
+#a2{
+    margin-top: 2px;
+    width: 100%;
+    height: 10vh;
+}
+
+#a2a{
+    text-decoration: underline 2px;
+    text-align: center;
+    font-size: small;
+    font-style: initial;
+    font-weight: 600;
+    margin-top: 40px;
+}
+
+#a3{
+    padding-left: 50px;
+    padding-right: 100px;
+    width: 100%;
+    height: 80vh;
+    
+}
+
+#a3box{
+    float: left;
+    margin-top: 50px;
+    margin-left: 50px;
+    border: 1px solid black;
+    width: 35%;
+    height: 32vh ;
+}
+
+
+
+#a4{
+    margin-top: 2px;
+    
+    width: 100%;
+    height: 40vh;
+}
+
+#bmain{
+
+    
+    width: 100%;
+    height: 60vh;
+    background-image: linear-gradient(rgba(1,2,3,0.6), rgba(1,2,3,0.6)), url(istockphoto-1272711223-612x612.jpg);
+    background-position: center;
+    background-size: cover;
+    
+}
+
+#imgbox{
+    display: flex;
+}
+#imgbox1{
+    margin-top: 80px;
+    margin-left: 150px;
+   
+    width: 40%;
+    height: 50vh;
+}
+#imgbox2{
+    margin-top: 30px;
+    display: flex;
+    position: relative;
+    width: 40%;
+    height: 50vh;
+}
+#btn2{
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 20px;
+    height: 32px;
+}
+
+#btn3{
+    background-color: rgb(142, 234, 184);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    height: 32px;
+    width: 100px;
+}
+
+#img21{
+
+    position: absolute;
+    left: 70px;
+    top: 40px;
+    margin-top: 20px;
+    width: 37%;
+    height: 25vh;
+    background-image: url(healthy-avo-food.jpg);
+    background-position: center;
+    background-size: cover;
+}
+#img22{
+    position: absolute;
+    top: 110px;
+    z-index: 1;
+    margin-top: 20px;
+    width: 30%;
+    height: 25vh;
+    background-image: url(fried-salmon-steak-cooked-green-600nw-2489026949.jpg);
+    background-position: center;
+    background-size: cover;
+}
+#img23{
+    position: absolute;
+    left: 100px;
+    top: 190px;
+    margin-top: 20px;
+    width: 40%;
+    height: 25vh;
+    background-image: url(roasted-chicken-dinner-platter-delicious-feast_632498-25445.jpg);
+    background-position: center;
+    background-size: cover;
+}
+#list1{
+    text-align: center;
+}
+#list1 a{
+    text-decoration: none;
+    color: black;
+    margin-left: 20px;
+    margin-top: 40px;
+}
+
+#list1 a:hover {
+    cursor: pointer;
+    color: rgb(128, 207, 164)
+}
+
+#mimg{
+    display: flex;
+    margin-left: 70px;
+    margin-right: 180px;
+    width: 100%;
+    height: 35vh;
+    margin-top: 20px;
+    
+}
+#mimg2{
+    display: flex;
+    margin-left: 70px;
+    margin-right: 180px;
+    width: 100%;
+    height: 35vh;
+    
+}
+#ming1{
+   
+    width: 15%;
+    height: 30vh;
+    background-image: url(pexels-steve-1585325.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+#ming2{
+   
+    width: 15%;
+    height: 30vh;
+    background-image: url(pexels-steve-1585325.jpg);
+    background-position: center;
+    background-size: cover;
+}
+#ming3{
+    
+    width: 15%;
+    height: 30vh;
+    background-image: url(pexels-steve-1585325.jpg);
+    background-position: center;
+    background-size: cover;
+}
+#ming4{
+    border: 1px solid white;
+    width: 15%;
+    height: 30vh;
+    background-image: url(pexels-steve-1585325.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+#part2{
+    border: 2px solid rgb(171, 223, 194);
+    width: 100%;
+    height: 60vh;
+    background-color: rgb(171, 223, 194) ;
+}
+#prpart2a{
+    display: flex;
+    margin-right: 150px;
+}
+#part2a{
+    margin-left: 200px;
+    width: 30%;
+    height: 40vh;
+    background-image: url(istockphoto-476116580-612x612.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+#part2aa{
+    background-color: black;
+    opacity: 0.6;
+}
+
+#part2b{
+    margin-left: 20px;
+
+    width: 25%;
+    height: 40vh;
+}
+#part2c{
+    width: 99%;
+    height: 19vh;
+    background-image: url(istockphoto-476116580-612x612.jpg);
+    background-position: center;
+    background-size: cover;
+}
+#part2d{
+    margin-top: 20px; 
+    width: 99%;
+    height: 18vh;
+    background-image: url(istockphoto-476116580-612x612.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+#bblock{
+    display: flex;
+    padding: 10px;
+    gap: 20px;
+    align-items: center;
+    padding-left: 180px;
+    margin-top: 10px;
+    width: 100%;
+    height: 20vh;
+}
+
+#bblock1{
+    background-color: rgb(240, 240, 241);
+    width: 12%;
+    height: 12vh;
+}
+#bblock1 h3{
+    text-align: center;
+    color: rgb(142, 234, 184);
+    margin-top: 20px;
+}
+
+#bblock1 p{
+    text-align: center;
+    margin-bottom: 20px;
+}
+#cblock{
+   
+    width: 100%;
+    height: 50vh;
+    background-image: linear-gradient(rgba(2,3,4,0.9), rgba(128, 157, 186, 0.9)), url('pexels-stywo-1054218.jpg');
+    background-position: center;
+    background-size: cover;
+}
+#cblock2{
+    display: flex;
+    padding-left: 320px;
+    gap: 20px;
+}
+#cblock1{
+    
+    width: 35%;
+    height: 35vh;
+}
+#cblock1a{
+    border: 2px solid black;
+    width: 20%;
+    height: 8vh;
+    float: left;
+}
+#cblock1a{
+    border: 2px solid black;
+    width: 38%;
+    height: 7vh;
+ 
+}
+#cblock2a{
+    border: 2px solid black;
+    width: 38%;
+    height: 7vh;
+}
+#cblock3a{
+    border: 2px solid black;
+    width: 80%;
+    height: 20vh;
+}
+#cblockm{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 40%;
+    height: 27vh;
+}
+
+#infob{
+    color: white;
+    background-color:rgb(142, 234, 184);
+   height: 5vh;
+   border: none;
+   border-radius: 20px;
+}
+}
+
+
